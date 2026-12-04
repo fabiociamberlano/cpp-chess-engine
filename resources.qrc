@@ -1,0 +1,22 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource>
+	<file>images/bishop_b.svg</file>
+	<file>images/bishop_w.svg</file>
+	<file>images/king_b.svg</file>
+	<file>images/king_w.svg</file>
+	<file>images/knight_b.svg</file>
+	<file>images/knight_w.svg</file>
+	<file>images/pawn_b.svg</file>
+	<file>images/pawn_w.svg</file>
+	<file>images/queen_b.svg</file>
+	<file>images/queen_w.svg</file>
+	<file>images/rook_b.svg</file>
+	<file>images/rook_w.svg</file>
+	<file>sounds/newgame.wav</file>
+	<file>sounds/move.wav</file>
+	<file>sounds/capture.mp3</file>
+	<file>sounds/promotion.wav</file>
+	<file>sounds/check.wav</file>
+	<file>sounds/end.wav</file>
+</qresource>
+</RCC>
